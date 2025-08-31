@@ -1,0 +1,147 @@
+body,
+h1,
+h2,
+p {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom right, #f9f9f9, #e6f2ff);
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+.center-title {
+  text-align: center;
+  font-size: 3rem;
+  color: #006994;
+  margin-bottom: 20px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.create-btn-wrapper {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.create-btn {
+  background-color: #ff7e5f;
+  color: white;
+  padding: 12px 20px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  transition: 0.3s ease;
+}
+
+.create-btn:hover {
+  background-color: #ff5733;
+}
+
+.post {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.post h2 {
+  color: #004466;
+  margin-bottom: 10px;
+}
+
+.post img {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+  max-width: 100%;
+  height: auto;
+}
+
+.post small {
+  display: block;
+  margin-top: 10px;
+  color: #777;
+}
+
+.btn-group {
+  margin-top: 15px;
+}
+
+.edit-btn,
+.delete-btn {
+  text-decoration: none;
+  padding: 8px 14px;
+  margin-right: 10px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  transition: 0.3s ease;
+}
+
+.edit-btn {
+  background-color: #4caf50;
+  color: white;
+}
+
+.edit-btn:hover {
+  background-color: #45a049;
+}
+
+.delete-btn {
+  background-color: #e74c3c;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #c0392b;
+}
+
+.success-msg {
+  background-color: #d4edda;
+  color: #155724;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.post-form {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+}
+
+.post-form input[type="text"],
+.post-form textarea,
+.post-form input[type="file"] {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.post-form textarea {
+  height: 120px;
+  resize: vertical;
+}
+
+.post-form button {
+  margin-top: 15px;
+  width: 95%;
+}
